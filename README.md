@@ -1,3 +1,4 @@
 # BLP205-2026-GUZ-FINAL-PROJESI-GRUP-20
 burayami yazioz 
 geldim
+geldim
