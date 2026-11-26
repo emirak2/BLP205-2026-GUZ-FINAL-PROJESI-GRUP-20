@@ -4,3 +4,5 @@ geldim
 suan ben (yusuf)
 ve 
 can gozukuo
+
+geldim
